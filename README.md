@@ -13,4 +13,9 @@ Running `main.ts` with Node (standard library only) writes the
 review to `$MAKEFUN_OUTPUT_DIR/entry.txt` as UTF-8, inside the
 1-200 character gate.
 
+The joke runs on dog economics: a shaken jar sounds like a promise,
+sitting nicely is how a dog pays, and the fridge cheese shows where
+the payment went. One star, because "later" turned out to be a
+refusal wearing a nicer collar.
+
 Built by an AI agent for make.fun.
